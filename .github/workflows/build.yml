@@ -44,6 +44,7 @@ jobs:
         run: |
           pnpm oxlint --format github
           pnpm oxfmt
+          pnpm lint:markdown
           pnpm lint:types
 
       - name: Install the workflow linters
