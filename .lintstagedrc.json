@@ -1,5 +1,6 @@
 {
+  "*.md": ["markdownlint-cli2 --fix", "oxfmt"],
   "*.{js,ts,cjs,mjs}": ["oxlint --fix", "oxfmt"],
   ".github/workflows/*.{yml,yaml}": ["jactionlint", "zizmor --offline"],
-  "!*.{js,ts,cjs,mjs}": "oxfmt --no-error-on-unmatched-pattern"
+  "!*.{md,js,ts,cjs,mjs}": "oxfmt --no-error-on-unmatched-pattern"
 }
